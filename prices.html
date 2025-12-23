@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+    <meta charset="UTF-8">
+    <title>Tarife - NS Software</title>
+    <link rel="stylesheet" href="style/style.css">
+</head>
+<body>
+    <header>
+        <div class="logo-container">
+            <img src="images/logo.jpg" alt="Logo NS Software" class="logo">
+            <h1>NS Software</h1>
+        </div>
+        
+        <nav>
+            <ul>
+                <li><a href="home.html" class="active">Acasa</a></li>
+                <li><a href="services.html">Servicii</a></li>
+                <li><a href="prices.html">Tarife</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section>
+            <h2>Tarife Consultanta & Dezvoltare</h2>
+            <p>Lista tarifelor noastre standard pentru serviciile de outsourcing.</p>
+            
+            <div id="container-tabel"></div>
+        </section>
+
+        <section class="calculator-sectiune">
+            <h3>Estimare Cost Proiect</h3>
+            <p>Calculeaza costul estimativ in functie de numarul de ore necesare.</p>
+            
+            <label for="nr-ore">Numar ore estimate:</label>
+            <input type="number" id="nr-ore" value="10" min="1">
+            
+            <br><br>
+            
+            <label for="tip-specialist">Tip Specialist:</label>
+            <select id="tip-specialist">
+                <option value="25">Junior Developer (25 EUR/ora)</option>
+                <option value="45">Senior Developer (45 EUR/ora)</option>
+                <option value="60">Software Architect (60 EUR/ora)</option>
+            </select>
+
+            <button onclick="calculeazaCost()">Calculeaza Total</button>
+
+            <p><strong>Cost estimat: <span id="rezultat">0</span> EUR</strong></p>
+        </section>
+    </main>
+
+    <footer>
+        <p>Email: <a href="mailto:office@ns.software">office@ns.software</a></p>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
